@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8d6dc">
+  <title>臺羅 × 英文｜雙語學習入口</title>
+  <style>
+    :root { --ink:#59352f; --pink:#f6cbd2; --mint:#c8eee5; --coral:#f3a77f; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; min-height:100vh; color:var(--ink);
+      font-family: "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;
+      background: linear-gradient(125deg,#f9d5d9 0%,#f8e8df 46%,#c9efe6 100%);
+      padding:32px 18px 48px;
+    }
+    .wrap { width:min(980px,100%); margin:auto; }
+    header { text-align:center; padding:22px 10px 20px; }
+    .eyebrow { display:inline-block; background:#ffffffb8; border:1px solid #fff;
+      border-radius:999px; padding:7px 16px; font-size:.9rem; letter-spacing:.08em; }
+    h1 { font-size:clamp(2rem,6vw,3.5rem); line-height:1.2; margin:18px 0 10px;
+      text-shadow:3px 3px 0 #fff; }
+    .subtitle { font-size:clamp(1rem,2.5vw,1.2rem); margin:0; }
+    .hero {
+      margin:20px auto 26px; max-width:850px; border:5px solid #fff;
+      border-radius:28px; overflow:hidden; box-shadow:0 12px 30px #76534a20;
+      background:#ffffffa8;
+    }
+    .hero img { display:block; width:100%; height:auto; }
+    .section-title { text-align:center; font-size:1.35rem; margin:28px 0 16px; }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .card {
+      background:#ffffffdc; border:2px solid #fff; border-radius:24px;
+      padding:22px 18px; text-align:center; box-shadow:0 8px 20px #76534a18;
+      display:flex; flex-direction:column; align-items:center;
+    }
+    .emoji { font-size:2.5rem; margin-bottom:8px; }
+    .card h2 { font-size:1.2rem; margin:4px 0 8px; }
+    .card p { line-height:1.65; min-height:3.2em; margin:0 0 18px; color:#72554e; }
+    .btn {
+      display:inline-block; width:100%; max-width:220px; padding:13px 16px;
+      border-radius:999px; text-decoration:none; color:#fff; font-weight:800;
+      background:#b96e78; box-shadow:0 4px 0 #92535d; transition:transform .15s,filter .15s;
+    }
+    .card:nth-child(2) .btn { background:#d88b59; box-shadow:0 4px 0 #ae6c45; }
+    .card:nth-child(3) .btn { background:#5d9d91; box-shadow:0 4px 0 #44796f; }
+    .btn:hover { filter:brightness(1.06); transform:translateY(-2px); }
+    .btn:focus-visible { outline:4px solid #59413a; outline-offset:4px; }
+    footer { text-align:center; margin-top:30px; color:#775c55; font-size:.9rem; }
+    @media (max-width:720px) {
+      body { padding:18px 14px 34px; }
+      .cards { grid-template-columns:1fr; }
+      .card p { min-height:0; }
+      .card { padding:20px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <span class="eyebrow">一起探索語言的有趣之處</span>
+      <h1>臺羅 × 英文<br>雙語學習入口</h1>
+      <p class="subtitle">從臺羅拼音出發，發現英文發音的小祕密！</p>
+    </header>
+
+    <figure class="hero">
+      <img src="assets/臺羅英文學習圖卡.webp" alt="臺羅與英文發音比較的可愛學習圖卡">
+    </figure>
+
+    <h2 class="section-title">🌟 選擇一個學習入口 🌟</h2>
+    <section class="cards" aria-label="學習資源">
+      <article class="card">
+        <div class="emoji" aria-hidden="true">🎬</div>
+        <h2>影音教學</h2>
+        <p>觀看影片，一起認識臺羅與英文發音。此連結需連上網路。</p>
+        <a class="btn" href="https://youtu.be/3-LyBeLOzJg" target="_blank" rel="noopener noreferrer">線上觀看影片</a>
+      </article>
+      <article class="card">
+        <div class="emoji" aria-hidden="true">📘</div>
+        <h2>教材 PDF</h2>
+        <p>開啟完整教材，閱讀臺羅與英文的學習內容。</p>
+        <a class="btn" href="assets/學臺語拼音竟讓英文更標準.pdf" target="_blank" rel="noopener">開啟 PDF 教材</a>
+      </article>
+      <article class="card">
+        <div class="emoji" aria-hidden="true">🖼️</div>
+        <h2>學習圖卡</h2>
+        <p>查看圖像整理，快速掌握拼音與發音差異。</p>
+        <a class="btn" href="assets/臺羅英文學習圖卡.webp" target="_blank" rel="noopener">查看學習圖卡</a>
+      </article>
+    </section>
+    <footer>慢慢學、開心學，讓臺羅與英文互相幫助 💗</footer>
+  </main>
+</body>
+</html>
